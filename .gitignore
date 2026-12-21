@@ -11,3 +11,6 @@ task-logs/
 
 # distilled experience (user-specific)
 experience/
+
+# local report
+PROJECT_ANALYSIS_REPORT.md
